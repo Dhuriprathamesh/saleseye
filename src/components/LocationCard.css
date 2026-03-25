@@ -1,0 +1,96 @@
+.loc-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+
+.lc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.lc-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lc-pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.lc-pulse-dot.green  { background: var(--accent-emerald); animation: pulse-ring 2s infinite; }
+.lc-pulse-dot.blue   { background: var(--accent-blue); animation: pulse-ring 1s infinite; }
+.lc-pulse-dot.red    { background: var(--accent-rose); }
+.lc-pulse-dot.grey   { background: var(--text-muted); }
+
+.lc-title {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  margin-bottom: 3px;
+}
+
+.lc-subtitle {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.lc-error {
+  background: rgba(244,63,94,0.08);
+  border: 1px solid rgba(244,63,94,0.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: var(--accent-rose);
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.lc-address {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 13px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  background: rgba(14,165,233,0.05);
+  border: 1px solid rgba(14,165,233,0.12);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.lc-pin { flex-shrink: 0; }
+
+.lc-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.lc-coords { font-family: monospace; }
+
+.lc-empty { display: flex; flex-direction: column; gap: 8px; }
+
+.lc-skeleton {
+  height: 12px;
+  background: linear-gradient(90deg, var(--border) 25%, var(--border-glow) 50%, var(--border) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.lc-skeleton.short { width: 60%; }
+
+.lc-note {
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}

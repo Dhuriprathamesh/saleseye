@@ -1,0 +1,120 @@
+.team-table { overflow: hidden; }
+
+.table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 22px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table-header h3 { font-size: 16px; font-weight: 700; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+thead tr {
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  padding: 12px 18px;
+  text-align: left;
+/* Inherit from global */
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  white-space: nowrap;
+}
+
+td {
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(30,45,71,0.5);
+  vertical-align: middle;
+}
+
+tbody tr {
+  transition: background 0.2s;
+  animation: fadeUp 0.4s ease both;
+}
+
+tbody tr:hover { background: rgba(255,255,255,0.02); }
+tbody tr:last-child td { border-bottom: none; }
+
+.sp-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sp-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-violet));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+/* Inherit from global */
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.sp-name {
+  font-weight: 600;
+/* Inherit from global */
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.sp-id {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.table-num {
+/* Inherit from global */
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.table-num.blue { color: var(--accent-blue); }
+.table-num.green { color: var(--accent-emerald); }
+
+.rate-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rate-bar {
+  flex: 1;
+  height: 5px;
+  background: var(--border);
+  border-radius: 3px;
+  min-width: 70px;
+  overflow: hidden;
+}
+
+.rate-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.8s ease;
+}
+
+.rate-text {
+/* Inherit from global */
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  min-width: 32px;
+}

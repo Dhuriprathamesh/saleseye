@@ -1,0 +1,26 @@
+{
+  "SP01": {
+    "spId": "SP01",
+    "name": "Arjun Sharma",
+    "address": "Antop Hill, Maharashtra",
+    "lat": 19.021644837254904,
+    "lng": 72.87085986666668,
+    "updatedAt": "2026-03-25T08:41:43.153349+00:00"
+  },
+  "SP05": {
+    "spId": "SP05",
+    "name": "Kiran Kumar",
+    "address": "Antop Hill, Maharashtra",
+    "lat": 19.021646398076925,
+    "lng": 72.87084875384616,
+    "updatedAt": "2026-03-25T07:34:38.436897+00:00"
+  },
+  "SP02": {
+    "spId": "SP02",
+    "name": "Priya Patel",
+    "address": "Antop Hill, Maharashtra",
+    "lat": 19.02166217792208,
+    "lng": 72.87083714545454,
+    "updatedAt": "2026-03-25T08:29:00.221475+00:00"
+  }
+}

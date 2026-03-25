@@ -1,24 +1,28 @@
-import logo from './logo.svg';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { AppProvider } from './context/AppContext';
+import Login from './pages/Login';
+import SalespersonDashboard from './pages/SalespersonDashboard';
+import ManagerDashboard from './pages/ManagerDashboard';
+import DirectorDashboard from './pages/DirectorDashboard';
+import CustomerForm from './pages/CustomerForm';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <AppProvider>
+      <Router>
+        <Routes>
+          <Route path="/"            element={<Login />} />
+          <Route path="/login"       element={<Login />} />
+          <Route path="/director"    element={<DirectorDashboard />} />
+          <Route path="/manager"     element={<ManagerDashboard />} />
+          <Route path="/salesperson" element={<SalespersonDashboard />} />
+          <Route path="/form/:salesId" element={<CustomerForm />} />
+          <Route path="*"            element={<Navigate to="/" />} />
+        </Routes>
+      </Router>
+    </AppProvider>
   );
 }
 
